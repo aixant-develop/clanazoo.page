@@ -1,0 +1,15 @@
+{
+  "new_chat": "+ New chat",
+  "placeholder": "Describe the experience you want or what you want to host",
+  "greeting_example": "Hi! I'd like to join an experience to learn to cook Italian food with others",
+  "nav_about": "About us",
+  "nav_contact": "Contact",
+  "nav_terms": "Terms & conditions",
+  "register": "Sign up",
+  "signin": "Sign in",
+  "menu": {
+    "rename": "Rename",
+    "delete": "Delete"
+  },
+  "lang": "Language"
+}

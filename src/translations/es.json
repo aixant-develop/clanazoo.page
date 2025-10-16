@@ -1,0 +1,15 @@
+{
+  "new_chat": "+ Nuevo chat",
+  "placeholder": "Describe la experiencia que buscas o que quieres organizar",
+  "greeting_example": "Hola! Me gustaría participar en una experiencia para aprender a cocinar comida italiana con otras personas",
+  "nav_about": "Sobre nosotros",
+  "nav_contact": "Contacto",
+  "nav_terms": "Términos y condiciones",
+  "register": "Registrarse",
+  "signin": "Iniciar sesión",
+  "menu": {
+    "rename": "Renombrar",
+    "delete": "Eliminar"
+  },
+  "lang": "Idioma"
+}
